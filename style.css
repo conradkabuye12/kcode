@@ -103,3 +103,15 @@
         max-height: 65px;
     }
 }
+
+.contract-sum {
+    margin-top: 12px;
+    margin-bottom: 15px;
+    font-size: 13px;
+    color: #243b5a;
+    font-family: 'Poppins', sans-serif;
+}
+
+.contract-sum strong {
+    font-weight: 600;
+}
