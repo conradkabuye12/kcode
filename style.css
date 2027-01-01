@@ -104,8 +104,9 @@
     }
 }
 
+
 .contract-sum {
-    margin-top: 12px;
+    margin-top: 10px;
     margin-bottom: 15px;
     font-size: 13px;
     color: #243b5a;
@@ -115,3 +116,4 @@
 .contract-sum strong {
     font-weight: 600;
 }
+
